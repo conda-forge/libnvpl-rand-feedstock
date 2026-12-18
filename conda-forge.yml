@@ -1,3 +1,9 @@
+bot:
+  check_solvable: true
+  version_updates:
+    nvidia:
+      compute_subdir: nvpl
+      json_name: nvpl_rand
 build_platform:
   linux_aarch64: linux_aarch64
 conda_build:
@@ -8,10 +14,5 @@ github:
   tooling_branch_name: main
 provider:
   linux_aarch64: default
+  win_arm64: default
 test: native_and_emulated
-bot:
-  check_solvable: true
-  version_updates:
-    nvidia:
-      compute_subdir: nvpl
-      json_name: nvpl_rand
